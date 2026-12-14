@@ -1,81 +1,98 @@
 By downloading data from the ECMWF open data dataset, you agree to the terms: Attribution 4.0 International (CC BY 4.0). Please attribute ECMWF when downloading this data.
 By downloading data from the ECMWF open data dataset, you agree to the terms: Attribution 4.0 International (CC BY 4.0). Please attribute ECMWF when downloading this data.
 EGPB-BIRK-LEG-BRIEFING  EGPB -> Faeroer -> BIRK
-erzeugt 2026-12-07 21:16 UTC | Quelle ECMWF oper 20261207 12Z
+erzeugt 2026-12-14 08:40 UTC | Quelle ECMWF oper 20261214 00Z
 Strategie: Gegenwind-Leg WNW; tiefes Level = weniger Wind; on-top ueber
-mariner St. Levels FL80/100/120/140. Zielfenster 08.12. 12-18Z
+mariner St. Levels FL80/100/120/140. Zielfenster 14.12. 12-18Z
 HINWEIS: RH-basierte Ice-Flags = notwendige Bedingung, bewusst
 ueberwarnend (ECMWF-Glazierungs-Bias). Karten bleiben Pflicht:
 WAFS-Grids FL080/100/140, SIGWX, IMO/CFPS, Satellit Faeroer.
 
 GATES (automatisch, je Zeitschritt schlechtester Punkt)
 ============================================================
-08. 12Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +16kt
-08. 15Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +14kt
-08. 18Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +13kt
+14. 12Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +23kt
+14. 15Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +22kt
+14. 18Z  G1-Eisfrei-Lvl: OK   G2-OnTop080: OK   G3-Wind: OK   => [OK]  Best: FL080 HWmax +19kt
 
 G1: eisfreies Level vorhanden | G2: FZLVL<=FL080 oder FL080 trocken | G3: bestes eisfreies Level HWmax<=30kt
 
 
---- 08.12. 12Z (Step +24h) ---
+--- 14.12. 12Z (Step +12h) ---
 Punkt               FZLVL |  FL080 T/RH/ICE  HW |  FL100 T/RH/ICE  HW |  FL120 T/RH/ICE  HW |  FL140 T/RH/ICE  HW |
-EGPB Sumburgh       2500ft | -21.4C  68% -     +16 | -23.3C  53% -     +19 | -25.8C  51% -     +22 | -28.2C  48% -     +26 |
-Faeroer/EKVG        2500ft | -22.0C  67% -      +5 | -23.6C  59% -      +7 | -26.2C  52% -     +11 | -28.9C  45% -     +14 |
-Mid-Ocean           2500ft | -22.6C  77% -      +5 | -24.8C  72% -      +7 | -27.3C  62% -     +11 | -29.8C  52% -     +14 |
-BIRK Reykjavik      2500ft | -22.9C  85% -      +8 | -25.2C  83% -     +11 | -27.7C  71% -     +13 | -30.2C  59% -     +15 |
+EGPB Sumburgh       2500ft | -21.3C  20% -     +23 | -24.1C  21% -     +28 | -28.8C  25% -     +30 | -33.5C  28% -     +31 |
+Faeroer/EKVG        2500ft | -23.7C  27% -     +20 | -25.7C  18% -     +28 | -30.0C  22% -     +31 | -34.3C  27% -     +35 |
+Mid-Ocean           2500ft | -25.0C  31% -     +21 | -27.2C  17% -     +29 | -31.1C  22% -     +32 | -35.1C  27% -     +36 |
+BIRK Reykjavik      2500ft | -26.7C  43% -     +18 | -29.1C  33% -     +24 | -32.6C  34% -     +29 | -36.2C  36% -     +34 |
 Punkt               Track |  FL080 dir/spd |  FL100 dir/spd |  FL120 dir/spd |  FL140 dir/spd |
-EGPB Sumburgh       309T |   340/18kt |   336/22kt |   336/25kt |   337/29kt |
-Faeroer/EKVG        290T |   357/13kt |   353/16kt |   349/21kt |   346/26kt |
-Mid-Ocean           291T |   002/15kt |   356/17kt |   351/21kt |   347/25kt |
-BIRK Reykjavik      291T |   341/13kt |   336/16kt |   338/19kt |   340/23kt |
---- 08.12. 15Z (Step +27h) ---
+EGPB Sumburgh       309T |   326/23kt |   326/30kt |   325/31kt |   324/32kt |
+Faeroer/EKVG        290T |   338/30kt |   337/41kt |   334/44kt |   333/47kt |
+Mid-Ocean           291T |   334/28kt |   332/38kt |   332/42kt |   331/47kt |
+BIRK Reykjavik      291T |   332/25kt |   331/31kt |   330/37kt |   329/43kt |
+--- 14.12. 15Z (Step +15h) ---
 Punkt               FZLVL |  FL080 T/RH/ICE  HW |  FL100 T/RH/ICE  HW |  FL120 T/RH/ICE  HW |  FL140 T/RH/ICE  HW |
-EGPB Sumburgh       2500ft | -20.8C  56% -     +14 | -22.7C  45% -     +18 | -25.1C  41% -     +21 | -27.4C  37% -     +25 |
-Faeroer/EKVG        2500ft | -22.0C  64% -      +5 | -23.7C  54% -      +8 | -26.1C  51% -     +11 | -28.5C  48% -     +15 |
-Mid-Ocean           2500ft | -22.2C  76% -      +7 | -24.6C  73% -     +10 | -26.8C  65% -     +13 | -29.1C  58% -     +16 |
-BIRK Reykjavik      2500ft | -22.8C  90% -      +9 | -25.2C  93% -     +12 | -27.4C  81% -     +14 | -29.6C  68% -     +16 |
+EGPB Sumburgh       2500ft | -20.7C  17% -     +20 | -24.0C  20% -     +23 | -28.7C  23% -     +24 | -33.4C  26% -     +25 |
+Faeroer/EKVG        2500ft | -23.0C  26% -     +17 | -25.3C  23% -     +21 | -29.6C  28% -     +24 | -34.0C  33% -     +28 |
+Mid-Ocean           2500ft | -24.2C  32% -     +19 | -25.9C  24% -     +25 | -30.1C  26% -     +28 | -34.4C  28% -     +31 |
+BIRK Reykjavik      2500ft | -25.4C  36% -     +22 | -27.2C  26% -     +28 | -31.2C  31% -     +33 | -35.3C  36% -     +37 |
 Punkt               Track |  FL080 dir/spd |  FL100 dir/spd |  FL120 dir/spd |  FL140 dir/spd |
-EGPB Sumburgh       309T |   345/17kt |   343/21kt |   341/25kt |   340/29kt |
-Faeroer/EKVG        290T |   357/13kt |   353/17kt |   348/21kt |   344/25kt |
-Mid-Ocean           291T |   349/14kt |   345/17kt |   343/21kt |   341/24kt |
-BIRK Reykjavik      291T |   336/13kt |   337/17kt |   337/20kt |   337/23kt |
---- 08.12. 18Z (Step +30h) ---
+EGPB Sumburgh       309T |   330/21kt |   330/24kt |   328/25kt |   325/26kt |
+Faeroer/EKVG        290T |   342/27kt |   344/36kt |   339/37kt |   335/39kt |
+Mid-Ocean           291T |   341/29kt |   341/39kt |   338/41kt |   336/44kt |
+BIRK Reykjavik      291T |   334/30kt |   333/38kt |   331/43kt |   330/47kt |
+--- 14.12. 18Z (Step +18h) ---
 Punkt               FZLVL |  FL080 T/RH/ICE  HW |  FL100 T/RH/ICE  HW |  FL120 T/RH/ICE  HW |  FL140 T/RH/ICE  HW |
-EGPB Sumburgh       2500ft | -20.8C  56% -     +13 | -22.5C  44% -     +17 | -24.7C  38% -     +20 | -26.9C  31% -     +24 |
-Faeroer/EKVG        2500ft | -22.0C  72% -      +6 | -24.0C  67% -      +8 | -26.2C  57% -     +12 | -28.3C  47% -     +16 |
-Mid-Ocean           2500ft | -22.1C  85% -      +9 | -24.5C  88% -     +11 | -26.8C  76% -     +14 | -29.1C  65% -     +17 |
-BIRK Reykjavik      2500ft | -22.6C  80% -     +10 | -24.8C  82% -     +13 | -27.2C  76% -     +15 | -29.7C  69% -     +17 |
+EGPB Sumburgh       2500ft | -20.1C  16% -     +15 | -23.8C  20% -     +17 | -28.4C  23% -     +19 | -33.1C  26% -     +21 |
+Faeroer/EKVG        2500ft | -22.3C  28% -     +14 | -24.8C  31% -     +18 | -29.3C  32% -     +21 | -33.8C  33% -     +25 |
+Mid-Ocean           2500ft | -23.5C  33% -     +16 | -25.8C  36% -     +21 | -30.0C  36% -     +25 | -34.3C  37% -     +29 |
+BIRK Reykjavik      2500ft | -25.0C  39% -     +19 | -27.3C  37% -     +23 | -31.2C  40% -     +28 | -35.1C  43% -     +34 |
 Punkt               Track |  FL080 dir/spd |  FL100 dir/spd |  FL120 dir/spd |  FL140 dir/spd |
-EGPB Sumburgh       309T |   347/16kt |   345/20kt |   343/24kt |   341/28kt |
-Faeroer/EKVG        290T |   346/11kt |   345/14kt |   339/18kt |   336/23kt |
-Mid-Ocean           291T |   332/12kt |   334/15kt |   332/18kt |   330/22kt |
-BIRK Reykjavik      291T |   330/13kt |   333/17kt |   329/19kt |   327/21kt |
+EGPB Sumburgh       309T |   339/17kt |   337/19kt |   332/20kt |   327/22kt |
+Faeroer/EKVG        290T |   344/23kt |   343/30kt |   336/31kt |   330/32kt |
+Mid-Ocean           291T |   341/26kt |   340/32kt |   334/34kt |   329/37kt |
+BIRK Reykjavik      291T |   338/27kt |   339/34kt |   332/38kt |   327/42kt |
 
 METAR/TAF (aviationweather.gov)
 ============================================================
-METAR BIKF 072100Z 07012KT 040V100 9999 BKN026 04/02 Q1015
-METAR BIKF 072030Z 07014KT 9999 -RA SCT014 BKN025 04/02 Q1016
-METAR BIKF 072000Z 07014KT 9999 -RA SCT014 OVC026 04/01 Q1016
-METAR BIKF 071930Z 06015KT 9999 -RA SCT014 OVC030 03/00 Q1017
-METAR BIRK 072100Z 09010G22KT 060V140 9999 -RA SCT028 OVC047 05/02 Q1015
-METAR BIRK 072000Z 09012KT 040V130 9999 -RA BKN029 OVC046 05/00 Q1017
-METAR EKVG 072050Z AUTO 10018KT 9999 OVC015/// 05/03 Q1029 RMK OVC014/// WIND SKEID 12027KT
-METAR EKVG 072020Z AUTO 11018KT 9999 OVC016/// 05/03 Q1029 RMK BKN015/// WIND SKEID 12028KT
-METAR EKVG 071950Z AUTO 11018KT 9999 BKN021/// 05/03 Q1030 RMK BKN017/// WIND SKEID 12025KT
-METAR EKVG 071920Z AUTO 12018KT 9999 FEW016/// 05/03 Q1030 RMK FEW019/// FEW022/// WIND SKEID 12026KT
-METAR EGPB 072050Z AUTO 02004KT 9999 FEW031/// 04/02 Q1031
-METAR EGPB 072020Z AUTO 03002KT 9999 FEW031/// 05/04 Q1031
-METAR EGPB 071950Z COR 02004KT 9999 FEW030 05/03 Q1031 NOSIG
-METAR EGPB 071920Z COR 03004KT 9999 FEW028 05/04 Q1031 NOSIG
-METAR EGPC 072050Z AUTO 26006KT 4100 -RA BKN030/// OVC038/// 10/09 Q1031
-METAR EGPC 072020Z AUTO 26006KT 5000 -RA BKN029/// BKN034/// OVC046/// 10/09 Q1031
-METAR EGPC 071950Z AUTO 28006KT 9999 -RA SCT017/// BKN032/// OVC040/// 10/09 Q1031
-METAR EGPC 071920Z AUTO 27005KT 9999 SCT017/// BKN024/// BKN045/// 10/09 Q1031
+METAR BIKF 140830Z 15012KT 9999 -RA BKN017 05/03 Q0965
+METAR BIKF 140800Z 15012KT 120V180 9999 BKN016 06/04 Q0965
+METAR BIKF 140730Z 14012KT 9999 -DZ SCT014 BKN032 BKN100 06/03 Q0966
+METAR BIKF 140700Z 16014KT 9999 VCSH FEW010CB SCT038 BKN100 05/04 Q0966
+METAR EKVG 140820Z AUTO 25007KT 170V340 9999 BKN007/// BKN060/// 09/09 Q0989 REDZ RMK OVC003/// WIND SKEID VRB09G22KT
+METAR EKVG 140750Z AUTO 25008KT 210V320 9999 OVC006/// 09/09 Q0989 REDZ RMK BKN001/// OVC006/// WIND SKEID VRB08G26KT
+METAR EKVG 140720Z AUTO 24006G16KT 190V280 0900 R12/P1500U R30/P1500U DZRA FG OVC002/// 09/09 Q0988 REDZ RMK VV003 WIND SKEID VRB08G25KT
+METAR EKVG 140650Z AUTO VRB04G15KT 0250 R12/0900N R30/1100N FG OVC002/// 10/09 Q0988 REDZRA RMK VV003 WIND SKEID 22011G23KT 170V300
+METAR EGPB 140820Z COR 21015KT 2500 RADZ SCT003 BKN004 10/10 Q0999 NOSIG
+METAR EGPB 140750Z 21017KT 3000 RA SCT003 BKN005 10/10 Q0998 TEMPO BKN003
+METAR EGPB 140720Z 20019KT 3500 RA SCT003 BKN006 10/09 Q0998 TEMPO 2000 BKN003
+METAR EGPB 140650Z 20019KT 4000 -RA SCT004 BKN007 10/09 Q0998 TEMPO 2500 RADZ BKN004
+METAR EGPC 140820Z 20008KT 160V240 9999 BKN030 11/09 Q1000
+METAR EGPC 140750Z 20009KT 9999 SCT031 11/09 Q1000
+METAR EGPC 140720Z 18006KT 140V220 9999 FEW046 10/09 Q1000
+METAR EGPC 140650Z AUTO 19006KT 160V230 9999 NCD 10/09 Q1000
+METAR BIRK 140800Z 11009KT 080V150 9999 VCSH BKN027 06/04 Q0966
+METAR BIRK 140700Z 09007KT 9999 SCT032 BKN080 06/03 Q0967
 
-<html>
-<head><title>504 Gateway Time-out</title></head>
-<body>
-<center><h1>504 Gateway Time-out</h1></center>
-<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
-</body>
-</html>
+TAF BIKF 140757Z 1409/1509 14012KT 9999 -SHRA FEW010 BKN030 TX06/1409Z TN02/1500Z 
+  TEMPO 1409/1416 15015G25KT 
+  TEMPO 1409/1500 4000 SHRA BKN008CB 
+  BECMG 1422/1500 24010KT 
+  PROB40 
+  TEMPO 1500/1509 4000 SHRA BKN008CB
+TAF BIRK 140757Z 1409/1509 10008KT 9999 -SHRA FEW010 BKN030 TX06/1409Z TN03/1423Z 
+  TEMPO 1409/1500 4500 SHRA BKN013CB 
+  BECMG 1422/1500 20010KT 
+  PROB40 
+  TEMPO 1500/1509 4500 SHRA BKN013CB
+TAF EGPB 140801Z 1409/1418 20020G30KT 9999 BKN010 
+  BECMG 1409/1412 23020G30KT 
+  TEMPO 1409/1411 6000 RA -RADZ BKN006 
+  PROB40 
+  TEMPO 1409/1411 2500 RADZ BKN004 
+  TEMPO 1411/1414 BKN008 
+  BECMG 1412/1415 FEW010
+TAF EGPC 140801Z 1409/1418 19012KT 9999 SCT030 
+  PROB30 
+  TEMPO 1409/1418 20015G25KT
+TAF EKVG 140827Z 1409/1418 23010KT 0900 BCFG BKN002 
+  BECMG 1409/1411 21020KT 9999 NSW BKN020 
+  TEMPO 1411/1418 20022G35KT 4000 -SHRA BKN012CB
